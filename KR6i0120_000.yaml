@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0120/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 六菩薩亦當誦持經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0491.xml
+    old_id: T14n0491
+hash: sha256:73381d086beb02db408ab38a4132ee72c8b92b02fe629bc9e1aeaa474e9ed812

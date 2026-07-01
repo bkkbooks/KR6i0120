@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6i0120/v1
+canonical_location: https://kanripo.org/bkk/KR6i0120/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 六菩薩亦當誦持經
+  identifiers:
+    alt_id:
+    - T14n0491
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0491.xml
+    old_id: T14n0491
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0120_000.yaml, hash: 'sha256:73381d086beb02db408ab38a4132ee72c8b92b02fe629bc9e1aeaa474e9ed812'}
+  - {seq: 1, filename: KR6i0120_001.yaml, hash: 'sha256:9bab66a93547441051d95d55f926acf5f944f55fa259d2b1ee0cee0a578d77c1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0120_001.markers.yaml, hash: 'sha256:c03ba7c11dbd596a70e1369b0b2ae55ddb268805455ba4c2cdb993979b8f6d2f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0120_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 419
+  label: 六菩薩亦當誦持經
+  type: juan
+  level: 1
+hash: sha256:39617f23877e536bb8558f1db280b26f77fdeb2f2a6c3f339a04ccec7c0bd78b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
