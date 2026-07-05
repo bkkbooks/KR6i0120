@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0120_000.yaml, hash: 'sha256:73381d086beb02db408ab38a4132ee72c8b92b02fe629bc9e1aeaa474e9ed812'}
-  - {seq: 1, filename: KR6i0120_001.yaml, hash: 'sha256:9bab66a93547441051d95d55f926acf5f944f55fa259d2b1ee0cee0a578d77c1'}
+  - {seq: 1, filename: KR6i0120_001.yaml, hash: 'sha256:ef268e213f621747fb817442546fdde0988753bd65ec6401ccd0b83646e2dd72'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0120_001.markers.yaml, hash: 'sha256:c03ba7c11dbd596a70e1369b0b2ae55ddb268805455ba4c2cdb993979b8f6d2f'}
+  - {seq: 0, role: markers, filename: assets/KR6i0120_000.markers.yaml, hash: 'sha256:608753715ca4dc44f2b64a4b846613f025892e107f65ee663921b2c2468fca2c'}
+  - {seq: 1, role: markers, filename: assets/KR6i0120_001.markers.yaml, hash: 'sha256:383f2045696c7d71603c2f2d2acf54767215c87256f6f4c66a4967245ebd5243'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 六菩薩亦當誦持經
   type: juan
   level: 1
-hash: sha256:39617f23877e536bb8558f1db280b26f77fdeb2f2a6c3f339a04ccec7c0bd78b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5f93b71a51803c9476b7257c55f5b241c3a1451a9ba8e4caa7d057aa578b79ef
