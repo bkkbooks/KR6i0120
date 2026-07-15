@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0120/v1
 canonical_location: https://kanripo.org/bkk/KR6i0120/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 六菩薩亦當誦持經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0120_000.yaml, hash: 'sha256:73381d086beb02db408ab38a4132ee72c8b92b02fe629bc9e1aeaa474e9ed812'}
-  - {seq: 1, filename: KR6i0120_001.yaml, hash: 'sha256:ef268e213f621747fb817442546fdde0988753bd65ec6401ccd0b83646e2dd72'}
+  - {seq: 1, filename: KR6i0120_001.yaml, hash: 'sha256:9b2abe51aab0d91123382383af46685a426e22f4b8ecc338886ce989609e1a2f'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0120_000.markers.yaml, hash: 'sha256:608753715ca4dc44f2b64a4b846613f025892e107f65ee663921b2c2468fca2c'}
-  - {seq: 1, role: markers, filename: assets/KR6i0120_001.markers.yaml, hash: 'sha256:383f2045696c7d71603c2f2d2acf54767215c87256f6f4c66a4967245ebd5243'}
+  - {seq: 1, role: markers, filename: assets/KR6i0120_001.markers.yaml, hash: 'sha256:df2c4db3ad52938a6dc73bf3fb37967af3dbcd0fad25050a9148cc839b79dca8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 六菩薩亦當誦持經
   type: juan
   level: 1
-hash: sha256:5f93b71a51803c9476b7257c55f5b241c3a1451a9ba8e4caa7d057aa578b79ef
+hash: sha256:f8e299f66c3fe0c3ffae19466214eaf05cc147403ae6b21160531accb3b44e25
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
